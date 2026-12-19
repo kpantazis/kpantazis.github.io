@@ -1,6 +1,6 @@
-I am a data scientist and applied mathematician with a Ph.D. in mathematics, working at the intersection of machine learning, scientific AI, network science, and data-driven decision support.
+I am a data scientist and applied mathematician with a Ph.D. in mathematics, working at the intersection of machine learning, scientific AI, statistics, network science, and data-driven decision support.
 
-My current work focuses on building practical machine-learning systems for complex scientific and industrial data. I am especially interested in roles where statistical thinking, model evaluation, optimization, and clear communication are needed to turn limited or noisy data into useful decisions.
+My work focuses on building practical machine-learning and statistical systems for complex scientific, biomedical, and industrial data. I am currently open to new roles where statistical thinking, model evaluation, optimization, and clear communication are needed to turn limited or noisy data into useful decisions.
 
 **Contact:** [konstantinos_pantazis@hotmail.com](mailto:konstantinos_pantazis@hotmail.com) | Windeck-Mauel, Germany
 **Profiles:** [LinkedIn](https://linkedin.com/in/konstantinos-pantazis-) | [Google Scholar](https://scholar.google.com/citations?user=PYunIWYAAAAJ&hl=en) | [ResearchGate](https://www.researchgate.net/profile/Konstantinos-Pantazis-5)
@@ -11,7 +11,7 @@ My current work focuses on building practical machine-learning systems for compl
 
 # Industry
 
-I am currently a Data Scientist at [Deus Ex Machina](https://ekmechanes.com/), a subsidiary of [PIPA AI](https://pipacorp.com/), where I work on machine-learning and data-science systems for scientific and industrial applications.
+From September 2024 to August 2026, I was a Data Scientist at [Deus Ex Machina](https://ekmechanes.com/), a subsidiary of [PIPA AI](https://pipacorp.com/), where I worked on machine-learning and data-science systems for scientific and industrial applications.
 
 My industry profile is centered on:
 
@@ -25,12 +25,13 @@ My industry profile is centered on:
 ## Selected Industry Experience
 
 **Data Scientist, Deus Ex Machina / PIPA AI**  
-Athens, Greece / Remote, September 2024 - Present
+Athens, Greece / Remote, September 2024 - August 2026
 
-- Build machine-learning workflows for scientific and industrial datasets, including predictive modeling, feature selection, automated retraining, and model evaluation.
-- Develop decision-support workflows that combine data processing, statistical modeling, and optimization.
-- Work with heterogeneous data sources, including APIs, databases, public datasets, and structured scientific information.
-- Evaluate LLM, NLP, and retrieval-based systems for information extraction and scientific knowledge workflows.
+- Owned the machine-learning layer of a digital food-extrusion platform, covering product-property prediction, process optimization, and guided lab experimentation.
+- Built predictive workflows combining classification and regression models with feature selection, systematic validation, and uncertainty-aware interpretation for limited and noisy data.
+- Implemented active-learning workflows that proposed informative follow-up lab trials when model confidence was low.
+- Integrated data from APIs, databases, public datasets, and structured scientific records into reproducible, documented pipelines.
+- Designed evaluation and verification pipelines for LLM-based biomedical information extraction, increasing measured system accuracy from below 80% to 93%.
 
 **Joint E+D & MSR Research Intern, Microsoft**  
 Seattle, USA, May 2022 - August 2022
@@ -65,7 +66,10 @@ Advisor: Professor [Vince Lyzinski](https://www.math.umd.edu/~vlyzinsk/)
 **Ph.D. Studies in Mathematics**, University of Massachusetts Amherst, 2017 - 2019  
 Transferred to the University of Maryland following advisor relocation.
 
-**B.Sc. in Applied Mathematics**, [National and Kapodistrian University of Athens](https://www.math.uoa.gr/), 2011 - 2016
+**M.Sc. Studies in Applied Mathematics**, [National and Kapodistrian University of Athens](https://www.math.uoa.gr/), 2016 - 2017  
+Completed the first year; left to begin doctoral studies in the USA.
+
+**B.Sc. in Mathematics, Applied Mathematics track**, [National and Kapodistrian University of Athens](https://www.math.uoa.gr/), 2011 - 2016
 
 ## Academic Experience
 
@@ -135,10 +139,11 @@ For the full academic version, please see my [Academic CV](docs/Academic_CV.pdf)
 
 Outside work, I value community service, health, and time outdoors.
 
+- Languages: Greek (native), English (full professional proficiency), German (A2, currently learning).
 - Blood and platelet donor in Greece and the United States.
 - Former probationary / associate member of [Hyattsville Volunteer Fire Department, Inc.](https://hvfd.com/).
 - Interested in hiking, running, cycling, climbing, and outdoor exploration. You can also find me on [Strava](https://www.strava.com/athletes/87778247).
 
 * * *
 
-Copyright 2026 Konstantinos Pantazis. Powered by [Jekyll](http://jekyllrb.com/) with the [minimal](https://github.com/pages-themes/minimal) theme. Hosted by [GitHub Pages](https://pages.github.com/). Last updated: May 29, 2026.
+Copyright 2026 Konstantinos Pantazis. Powered by [Jekyll](http://jekyllrb.com/) with the [minimal](https://github.com/pages-themes/minimal) theme. Hosted by [GitHub Pages](https://pages.github.com/). Last updated: December 19, 2026.
