@@ -91,7 +91,7 @@ University of Massachusetts Amherst, September 2018 - August 2019
    Eleftherios Tsivolas, Konstantinos Pantazis, Dimitrios Sfondylis, Marina Kontou, and Ilias Tagkopoulos. *Journal of Food Engineering*, under review, 2026.
 
 2. **Optimizing the Induced Correlation in Omnibus Joint Graph Embeddings.**  
-   Konstantinos Pantazis, Michael Trosset, William N. Frost, Carey E. Priebe, and Vince Lyzinski. *Journal of Computational and Graphical Statistics*, accepted for publication, 2026. [arXiv](https://arxiv.org/abs/2409.17544)
+   Konstantinos Pantazis, Michael Trosset, William N. Frost, Carey E. Priebe, and Vince Lyzinski. *Journal of Computational and Graphical Statistics*, accepted for publication, 2026. [Journal](https://www.tandfonline.com/doi/full/10.1080/10618600.2026.2652929)
 
 3. **Clustered Graph Matching for Label Recovery and Graph Classification.**  
    Zhirui Li, Jesus Arroyo, Konstantinos Pantazis, and Vince Lyzinski. *IEEE Transactions on Network Science and Engineering*, 10(6):3384-3395, 2023. [Journal](https://ieeexplore.ieee.org/document/10091478)
